@@ -1,8 +1,8 @@
 # 🚀 TEFTS Kapsamlı Açıklama Dökümanı
 # 🚀 TEFTS Comprehensive Explanation Document
 
-> **Hazırlayan / Prepared for:** Elektrik-Elektronik Mühendisi 20 Dakikalık Sunum  
-> **Prepared by / For:** Electrical-Electronics Engineer 20-Minute Presentation  
+> **Hazırlayan / Prepared by:** Elektrik-Elektronik Mühendisi 20 Dakikalık Sunum  
+> **Hazırlayan / Prepared by:** Electrical-Electronics Engineer 20-Minute Presentation  
 > **Konu / Subject:** Telemetry, Encoder and Flight Termination System (TEFTS)  
 > **Standart Uyumluluk / Standard Compliance:** IRIG-STD 106-04, IRIG-STD 313-01, MIL-STD-704F, MIL-STD-461G, MIL-STD-810H
 
@@ -150,7 +150,7 @@ Missile flight tests are extremely expensive and dangerous operations. During fl
 ### 🛫 Uçuş Testi Sırasında TEFTS'in Rolü / Role of TEFTS During Flight Test
 
 ```
-[AÇILIŞ]──►[ÖZ-TEST]──►[FIRLATMA ÖNCESİ]──►[FIRKLATMA]──►[UÇUŞ]──►[SONLANDIRMA/İNİŞ]
+[AÇILIŞ]──►[ÖZ-TEST]──►[FIRLATMA ÖNCESİ]──►[FIRLATMA]──►[UÇUŞ]──►[SONLANDIRMA/İNİŞ]
 [POWER-ON]──►[SELF-TEST]──►[PRE-LAUNCH]──►[LAUNCH]──►[FLIGHT]──►[TERMINATION/LANDING]
      │              │              │              │          │              │
   Batarya       BITE testi     Umbilikal       Güç          Sürekli       Pyro
@@ -1251,7 +1251,7 @@ Main Frame = N × Subframes (yavaş örneklenen kanallar için / for slow channe
 - **Konektör Keying:** Her konektör farklı keying → Yanlış takma fiziksel olarak imkansız
 - **Etiketleme:** J1, J2... etiketleri + fonksiyon açıklaması
 - **Renk kodlama:** Kritik konnektörler kırmızı
-- **Bakım erişimi:** 50 ms içinde kritik parçalara ulaşılabilir
+- **Bakım erişimi:** Standart araçlarla kritik parçalara kolayca ulaşılabilir
 - **El aletleri:** Standart el aletleriyle bakım yapılabilmeli
 
 ---
