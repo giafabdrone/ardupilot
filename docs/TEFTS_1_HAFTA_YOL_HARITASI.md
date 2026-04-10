@@ -1,7 +1,7 @@
 # 🚀 TEFTS Sunum Hazırlık Yol Haritası — 1 Haftalık Yoğun Plan
 # 🚀 TEFTS Presentation Preparation Roadmap — 1-Week Intensive Plan
 
-> **TR:** Bu döküman, TEFTS (Telemetri, Enkoder ve Uçuş Sonlandırma Sistemi) sunumuna 1 haftada hazırlanmak için kapsamlı, adım adım bir rehberdir.
+> **TR:** Bu doküman, TEFTS (Telemetri, Enkoder ve Uçuş Sonlandırma Sistemi) sunumuna 1 haftada hazırlanmak için kapsamlı, adım adım bir rehberdir.
 >
 > **EN:** This document is a comprehensive, step-by-step guide to prepare a TEFTS (Telemetry, Encoder and Flight Termination System) presentation in one week.
 
@@ -566,7 +566,7 @@ graph LR
 | **BDD** | Blok Tanım Diyagramı | Block Definition Diagram |
 | **IBD** | İç Blok Diyagramı | Internal Block Diagram |
 | **EBW** | Patlayıcı Köprü Teli | Exploding Bridgewire |
-| **IRIG** | Arası Aralık Enstrümantasyon Grubu | Inter-Range Instrumentation Group |
+| **IRIG** | Menziller Arası Enstrümantasyon Grubu | Inter-Range Instrumentation Group |
 | **SysML** | Sistemler Modelleme Dili | Systems Modeling Language |
 | **FMEA** | Hata Modu ve Etki Analizi | Failure Mode and Effects Analysis |
 | **FTA** | Hata Ağacı Analizi | Fault Tree Analysis |
@@ -732,6 +732,6 @@ graph LR
 
 ---
 
-*Bu döküman, TEFTS sunum hazırlığı için oluşturulmuş bir yol haritasıdır. / This document is a roadmap created for TEFTS presentation preparation.*
+*Bu doküman, TEFTS sunum hazırlığı için oluşturulmuş bir yol haritasıdır. / This document is a roadmap created for TEFTS presentation preparation.*
 
 *Son güncelleme / Last updated: 2026-04-10*
